@@ -2,9 +2,8 @@
 
 Standard Indo kratom is good. Super Indo is better. Significantly better. And most people buying Super Indo are getting neither.
 
-Here's the reality. "Super" is the most fraudulently applied word in the entire kratom market. It requires no certification, no specific harvesting documentation, no lab verification, and no regulatory compliance. Any vendor can add it to any product — standard Indo, generic green vein, even red vein relabeled white — and charge 30–40% more for the privilege.
+Here's the reality. "Super" is the most fraudulently applied word in the entire kratom market. It requires no certification, no specific harvesting documentation, no lab verification, and no regulatory compliance. Any vendor can add it to any product — standard Indo, generic green vein, even red vein relabeled white — and charge 30–40% more for the privilege. The actual Super Indo difference is real and measurable. Super Indo uses large-leaf selective harvesting — choosing only the largest, most mature, most alkaloid-dense leaves from Mitragyna speciosa plants. Larger leaves accumulate more mitragynine over their extended growth period. Independent analysis comparing Super Indo to standard Indo from identical plant sources shows mitragynine content running **15–25% higher** in properly verified Super grade leaf.
 
-The actual Super Indo difference is real and measurable. Super Indo uses large-leaf selective harvesting — choosing only the largest, most mature, most alkaloid-dense leaves from Mitragyna speciosa plants. Larger leaves accumulate more mitragynine over their extended growth period. Independent analysis comparing Super Indo to standard Indo from identical plant sources shows mitragynine content running **15–25% higher** in properly verified Super grade leaf.
 > **[Buy Premium Super Indo Kratom from Jack Botanicals](https://reviewscode.com/jb-shop)**
 > 
 > **AKA Certified | 9+ Lab Tests/Batch | 30% Off With Code "Jack30"**
@@ -355,10 +354,7 @@ Kona Kratom wins for freshness-preserved elevated potency. VIP Kratom wins for l
 
 For the complete package — testing rigor, harvesting authenticity, comparative potency data, and total transparency — Jack Botanicals wins every time.
 
----
 
-> **[Purchase Premium Super Indo Kratom Today from Jack Botanicals](https://reviewscode.com/jb-shop)**
-> **AKA Approved | 9+ Lab Tests/Batch | Get 30% Discount — Code "Jack30"**
 
 ---
 
